@@ -14,7 +14,7 @@ An interactive Tableau dashboard exploring receipts, expenditure, ministry and s
 4. Outcome-budget indicators
 5. Top government schemes by outlay
 6. State-wise allocation
-7. Scheme performance overview
+7. Top 5 States by Allocation
 
 ## Tools and workflow
 
@@ -50,9 +50,9 @@ The workflow described for this project includes preparing tables, building calc
 
 ![State-wise allocation](https://github.com/user-attachments/assets/fc517eb3-6283-43e5-ab78-e7ebdf35d0ab)
 
-### 7. Scheme performance
+### 7. Top 5 States by Allocation
 
-![Scheme performance](https://github.com/user-attachments/assets/a85dca04-056e-4e0b-bab5-853678305da9)
+Open the interactive Tableau story above and select **Page 7** to explore the ranking.
 
 ## Data notes
 
