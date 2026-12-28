@@ -86,3 +86,7 @@ The described workflow includes preparing budget tables, creating calculated fie
 ## Agile delivery and user stories
 
 See the [Jira-style Agile delivery plan](docs/AGILE_DELIVERY_PLAN.md) for the product goal, personas, prioritized epics, user stories, acceptance criteria, proposed sprint sequence and Definition of Done. This is portfolio planning documentation, not a claim of historical Jira usage or completed Scrum ceremonies.
+
+## Data, licensing, and third-party assets
+
+This repository does not claim ownership of third-party datasets, source documents, trademarks, images, fonts, or other external materials. Any such material remains subject to its original owner's license and usage terms. The dashboard and documentation are portfolio work; their publication does not grant permission to redistribute underlying source data or third-party assets. Where source-data provenance or permissions are not documented in this repository, treat them as unverified and do not assume unrestricted reuse.
