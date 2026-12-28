@@ -82,3 +82,7 @@ The described workflow includes preparing budget tables, creating calculated fie
 3. Document the Excel preparation steps and Tableau calculated fields.
 4. Add a figure-level source map linking each dashboard page to its exact official document and table/page.
 5. Add reconciliation checks for totals and state/ministry rankings.
+
+## Agile delivery and user stories
+
+See the [Jira-style Agile delivery plan](docs/AGILE_DELIVERY_PLAN.md) for the product goal, personas, prioritized epics, user stories, acceptance criteria, proposed sprint sequence and Definition of Done. This is portfolio planning documentation, not a claim of historical Jira usage or completed Scrum ceremonies.
